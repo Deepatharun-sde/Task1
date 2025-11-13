@@ -1,14 +1,21 @@
 nav{
     display: flex;
     background-color:antiquewhite;
+    align-items: center;
 }
 
+.links{
+    margin-left: 300px;
+
+}
+
+.left{
+    margin-left: 150px ;
+}
 
 
 .container{
     display: flex;
-
-
 }
 
 footer{
