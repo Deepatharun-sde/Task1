@@ -1,0 +1,17 @@
+nav{
+    display: flex;
+    background-color:antiquewhite;
+}
+
+
+
+.container{
+    display: flex;
+
+
+}
+
+footer{
+    background:antiquewhite;
+    text-align: center;
+}
